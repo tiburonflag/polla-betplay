@@ -1,0 +1,118 @@
+.auth-screen {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background:
+    radial-gradient(circle at 20% 15%, rgba(212, 175, 55, 0.12), transparent 40%),
+    radial-gradient(circle at 80% 85%, rgba(30, 122, 70, 0.15), transparent 45%),
+    #0b1120;
+  font-family: 'Inter', system-ui, sans-serif;
+  padding: 24px;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: 380px;
+  background: #111a2e;
+  border: 1px solid rgba(212, 175, 55, 0.25);
+  border-radius: 16px;
+  padding: 40px 32px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.45);
+}
+
+.auth-eyebrow {
+  display: inline-block;
+  font-size: 12px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #d4af37;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.auth-title {
+  font-size: 26px;
+  font-weight: 800;
+  color: #f4f1ea;
+  margin: 0 0 4px;
+  letter-spacing: -0.01em;
+}
+
+.auth-subtitle {
+  font-size: 14px;
+  color: #8b95a8;
+  margin: 0 0 28px;
+  line-height: 1.5;
+}
+
+.auth-field {
+  margin-bottom: 16px;
+}
+
+.auth-label {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  color: #a8b0c0;
+  margin-bottom: 6px;
+}
+
+.auth-input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  border-radius: 8px;
+  border: 1px solid #253150;
+  background: #0b1120;
+  color: #f4f1ea;
+  font-size: 14px;
+  outline: none;
+  transition: border-color 0.15s ease;
+}
+
+.auth-input:focus {
+  border-color: #d4af37;
+}
+
+.auth-button {
+  width: 100%;
+  padding: 13px 14px;
+  border-radius: 8px;
+  border: none;
+  background: linear-gradient(135deg, #d4af37, #b8912c);
+  color: #0b1120;
+  font-weight: 700;
+  font-size: 14px;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: filter 0.15s ease;
+}
+
+.auth-button:hover {
+  filter: brightness(1.08);
+}
+
+.auth-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.auth-error {
+  background: rgba(214, 69, 69, 0.12);
+  border: 1px solid rgba(214, 69, 69, 0.35);
+  color: #f2a3a3;
+  font-size: 13px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  line-height: 1.4;
+}
+
+.auth-hint {
+  margin-top: 20px;
+  font-size: 12px;
+  color: #5f6b82;
+  text-align: center;
+  line-height: 1.5;
+}

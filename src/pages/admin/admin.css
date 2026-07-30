@@ -1,0 +1,157 @@
+.admin-screen .home-main {
+  padding-bottom: 32px;
+}
+
+.admin-select {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 12px;
+  border: 1px solid var(--line);
+  background: var(--navy-panel);
+  color: var(--paper);
+  font-family: var(--font-body);
+  font-size: 14px;
+}
+
+.admin-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.admin-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 14px 16px;
+  border-radius: 14px;
+  border: 1px solid var(--line);
+  background: var(--navy-panel);
+}
+
+.admin-row--stack {
+  flex-direction: column;
+  align-items: stretch;
+}
+
+.admin-row-main {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.admin-row-title {
+  font-weight: 700;
+  color: var(--paper);
+}
+
+.admin-row-meta {
+  font-size: 12px;
+  color: var(--fog);
+}
+
+.admin-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.admin-btn {
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--paper);
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.admin-btn--ok {
+  border-color: rgba(31, 163, 92, 0.5);
+  color: var(--green);
+}
+
+.admin-btn--reject {
+  border-color: rgba(255, 93, 93, 0.4);
+  color: var(--coral);
+}
+
+.admin-btn--ghost {
+  color: var(--fog);
+}
+
+.hero-cta.compact {
+  padding: 10px 14px;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.tournament-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.admin-match-row {
+  gap: 12px;
+}
+
+.admin-match-scores {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  gap: 10px;
+}
+
+.admin-score-field {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 11px;
+  color: var(--fog);
+}
+
+.admin-score-input {
+  width: 56px;
+  padding: 8px 10px;
+  border-radius: 10px;
+  border: 1px solid var(--line);
+  background: var(--navy-deep);
+  color: var(--paper);
+  font-size: 16px;
+  font-weight: 700;
+  text-align: center;
+  font-family: var(--font-body);
+}
+
+.admin-select--inline {
+  flex: 1;
+  min-width: 120px;
+}
+
+.admin-add-member {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.admin-add-member .admin-select {
+  flex: 1;
+  min-width: 180px;
+}
+
+.admin-search-results {
+  margin-top: 12px;
+}
+
+.admin-list--compact {
+  gap: 8px;
+}
+
+.admin-row--compact {
+  padding: 10px 14px;
+}
