@@ -1,14 +1,14 @@
 const HOUR_MS = 60 * 60 * 1000;
 
 export function getMatchDateTime(match) {
+  const [year, month, day] = match.match_date.split('-').map(Number);
+
   if (match.match_time) {
     const [hours, minutes, seconds = '0'] = match.match_time.split(':');
-    const date = new Date(match.match_date);
-    date.setHours(Number(hours), Number(minutes), Number(seconds), 0);
-    return date;
+    return new Date(year, month - 1, day, Number(hours), Number(minutes), Number(seconds), 0);
   }
 
-  return new Date(match.match_date);
+  return new Date(year, month - 1, day);
 }
 
 export function getPredictionDeadline(match) {
